@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>НеоДом — натяжные потолки в Костроме</title>
+  <meta name="description" content="Натяжные потолки под ключ в Костроме. Посмотрите варианты освещения, рассчитайте стоимость и запишитесь на бесплатный замер.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home" aria-label="НеоДом, главная"><i data-icon="Layers"></i>НеоДом</a>
+    <nav id="nav" aria-label="Основное меню">
+      <a href="#works">Наши работы</a>
+      <button data-open="about">О компании</button>
+      <button data-open="contacts">Контакты</button>
+      <button class="mobile-measure" data-open="measure">Записаться на замер</button>
+    </nav>
+    <div class="top-right">
+      <a class="phone" aria-label="Позвонить +7 (4942) 30-16-28" href="tel:+74942301628"><i data-icon="Phone"></i><span>+7 (4942) 30-16-28</span></a>
+      <button class="measure" data-open="measure">Записаться на замер</button>
+      <button class="menu circle" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i data-icon="Menu"></i></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="Натяжные потолки">
+      <div class="scene">
+        <img class="view active" src="assets/living.webp" alt="Гостиная с матовым потолком и трековыми светильниками" fetchpriority="high">
+        <img class="view" src="assets/bedroom.webp" alt="Спальня с парящим потолком">
+        <img class="view" src="assets/kitchen.webp" alt="Кухня со встроенными световыми линиями">
+      </div>
+      <div class="wash"></div>
+      <div class="intro">
+        <div class="location"><i data-icon="MapPin"></i>Кострома</div>
+        <h1><span>Натяжные</span><span>потолки <em>от 200 ₽/м²</em></span></h1>
+        <p>Подберём полотно и освещение под ваш<br class="wide"> интерьер. Установим всё под ключ.</p>
+        <button class="primary" data-open="calc"><i data-icon="Calculator"></i>Рассчитать стоимость</button>
+      </div>
+      <div class="benefits">
+        <span><i data-icon="Ruler"></i>Бесплатный замер</span>
+        <span><i data-icon="ShieldCheck"></i>Гарантия до 20 лет</span>
+      </div>
+      <div class="points"></div>
+      <div class="switcher" role="group" aria-label="Выбор интерьера">
+        <button class="circle" data-step="-1" aria-label="Предыдущий интерьер"><i data-icon="ChevronLeft"></i></button>
+        <div class="thumbs">
+          <button aria-pressed="true" aria-label="Гостиная"><img src="assets/living.webp" alt=""></button>
+          <button aria-pressed="false" aria-label="Спальня"><img src="assets/bedroom.webp" alt=""></button>
+          <button aria-pressed="false" aria-label="Кухня"><img src="assets/kitchen.webp" alt=""></button>
+        </div>
+        <button class="circle" data-step="1" aria-label="Следующий интерьер"><i data-icon="ChevronRight"></i></button>
+      </div>
+      <div class="sr" aria-live="polite" id="status"></div>
+    </section>
+    <section id="works">
+      <div class="section-top">
+        <h2>Примеры работ</h2>
+      </div>
+      <div class="gallery"></div>
+      <p class="note">На изображениях показаны визуализации.</p>
+    </section>
+  </main>
+  <dialog aria-labelledby="modal-heading">
+    <button class="close circle" aria-label="Закрыть" autofocus><i data-icon="X"></i></button>
+    <div class="content"></div>
+  </dialog>
+  <script src="icons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
