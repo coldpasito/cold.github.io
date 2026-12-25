@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пересвет Окна — окна и остекление в Твери</title>
+  <meta name="description" content="Окна в квартиры и дома, остекление балконов и лоджий в Твери и области. Примеры решений и предварительный расчёт.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/summer.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+  <script defer src="icons.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home" aria-label="Пересвет Окна, в начало"><img src="assets/mark.svg" alt="">Пересвет<span>Окна</span></a>
+  <nav id="nav" aria-label="Главное меню">
+    <div class="products">
+      <button id="catalog" aria-expanded="false" aria-controls="catalogItems">Продукция <i data-icon="ChevronDown"></i></button>
+      <div id="catalogItems" hidden>
+        <button data-item="0"><i data-icon="Building2"></i>Окна в квартиру</button>
+        <button data-item="1"><i data-icon="House"></i>Окна в дом</button>
+        <button data-item="2"><i data-icon="Armchair"></i>Балконы и лоджии</button>
+      </div>
+    </div>
+    <a href="#works">Наши работы</a>
+    <button data-open="about">О компании</button>
+    <button data-open="contacts">Контакты</button>
+    <button class="mobileCall" data-open="callback">Заказать звонок</button>
+  </nav>
+  <div class="actions">
+    <a class="phone" href="tel:+74822479847" aria-label="Позвонить 8 (4822) 47-98-47"><i data-icon="Phone"></i><span>8 (4822) 47-98-47</span></a>
+    <button class="callback" data-open="callback">Заказать звонок</button>
+    <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><i data-icon="Menu"></i><i data-icon="X"></i></button>
+  </div>
+</header>
+<main id="home">
+  <section class="hero" aria-labelledby="headline">
+    <div class="scene">
+      <div class="views">
+        <img src="assets/summer.webp" fetchpriority="high" alt="Распахнутое белое окно с видом на реку" class="summer">
+        <img src="assets/winter.webp" alt="" class="winter">
+      </div>
+      <div class="point glass">
+        <button aria-label="О стеклопакете" aria-expanded="false" aria-controls="glassTip"><i data-icon="Plus"></i></button>
+        <div class="tip" id="glassTip" hidden><strong>Стеклопакет</strong>Две камеры между тремя стёклами сохраняют тепло и приглушают шум с улицы.</div>
+      </div>
+      <div class="point handle">
+        <button aria-label="О фурнитуре" aria-expanded="false" aria-controls="handleTip"><i data-icon="Plus"></i></button>
+        <div class="tip" id="handleTip" hidden><strong>Фурнитура</strong>Поверните ручку вверх для проветривания или вбок, чтобы распахнуть окно.</div>
+      </div>
+      <div class="seasons" role="group" aria-label="Вид за окном">
+        <button data-season="summer" aria-pressed="true"><i data-icon="Sun"></i>Лето</button>
+        <button data-season="winter" aria-pressed="false"><i data-icon="Snowflake"></i>Зима</button>
+      </div>
+    </div>
+    <div class="copy">
+      <div class="place"><i data-icon="MapPin"></i>Тверь и область</div>
+      <h1 id="headline"><span>Больше света.</span><span>Больше тепла.</span></h1>
+      <p>Производим и устанавливаем окна в квартирах и&nbsp;домах, остекляем балконы и&nbsp;лоджии.</p>
+      <button class="primary" data-open="estimate"><i data-icon="Calculator"></i>Рассчитать стоимость</button>
+      <div class="benefits">
+        <button data-open="about"><i data-icon="Factory"></i>Своё производство</button>
+        <button data-open="measure"><i data-icon="Ruler"></i>Бесплатный замер</button>
+      </div>
+    </div>
+  </section>
+  <section id="works">
+    <div class="sectionHead">
+      <h2>Наши работы</h2>
+      <div class="filters" role="group" aria-label="Тип объекта">
+        <button data-filter="all" aria-pressed="true">Все</button>
+        <button data-filter="0" aria-pressed="false">Квартиры</button>
+        <button data-filter="1" aria-pressed="false">Дома</button>
+        <button data-filter="2" aria-pressed="false">Балконы</button>
+      </div>
+    </div>
+    <div class="grid">
+      <button class="card" data-item="0">
+        <span class="photo"><img src="assets/flat.webp" alt="Белое окно с широким подоконником в светлой гостиной"><i data-icon="Maximize2"></i></span>
+        <strong>Окна в квартиру</strong><span>Трёхстворчатое окно в гостиной</span>
+      </button>
+      <button class="card" data-item="1">
+        <span class="photo"><img src="assets/house.webp" alt="Панорамные окна в загородном доме в сосновом лесу"><i data-icon="Maximize2"></i></span>
+        <strong>Загородный дом</strong><span>Панорамное остекление с выходом на террасу</span>
+      </button>
+      <button class="card" data-item="2">
+        <span class="photo"><img src="assets/balcony.webp" alt="Застеклённая лоджия с деревянной отделкой"><i data-icon="Maximize2"></i></span>
+        <strong>Светлая лоджия</strong><span>Остекление от пола до потолка</span>
+      </button>
+    </div>
+    <p class="note">Визуализации вариантов остекления</p>
+  </section>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <button class="close" aria-label="Закрыть"><i data-icon="X"></i></button>
+  <div id="body"></div>
+</dialog>
+</body>
+</html>
