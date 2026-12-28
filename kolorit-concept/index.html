@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Колорит. Ремонт под ключ в Екатеринбурге</title>
+  <meta name="description" content="Ремонт квартир, домов и офисов в Екатеринбурге с гарантией 3 года. Рассчитайте стоимость работ и посмотрите проекты СК «Колорит».">
+  <link rel="icon" href="assets/mark.svg">
+  
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/gsap.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body><script>document.documentElement.classList.add("js")</script>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</svg>
+<button class="skip" data-scroll="main">Перейти к содержанию</button>
+<div class="container">
+<header>
+  <div class="brand"><img src="assets/mark.svg" width="42" height="40" alt="">Колорит</div>
+  <nav aria-label="Основное меню">
+    <button data-open="services">Услуги</button>
+    <button data-scroll="works">Наши работы</button>
+    <button data-open="about">О компании</button>
+    <button data-open="contacts">Контакты</button>
+  </nav>
+  <div class="reach">
+    <span class="tel">+7 (950) 656-23-08</span>
+    <button class="round menu" aria-label="Меню" data-open="navigation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="headline">
+  <div class="copy">
+    <button data-open="contacts" class="place"><svg aria-hidden="true"><use href="#pin"/></svg>Екатеринбург</button>
+    <h1 id="headline"><span><span>Ремонт</span></span> <span><span>под <b>ключ</b></span></span></h1>
+    <svg class="swoosh" viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M3 17Q89 -3 219 2Q280 3 299 13Q246 6 196 8Q55 13 8 22Q-2 21 3 17"/></svg>
+    <p>Квартиры, дома и офисы<br>с гарантией на 3 года</p>
+    <button class="primary" data-open="calc">Рассчитать стоимость<svg aria-hidden="true"><use href="#diagonal"/></svg></button>
+  </div>
+  <div class="room" role="group" aria-label="Визуализация гостиной до и после ремонта">
+    <div class="interior">
+      <img class="finished" src="assets/after.webp" alt="Визуализация светлой гостиной с дубовыми панелями и большим окном" width="1900" height="828" fetchpriority="high">
+      <div class="shell"><img src="assets/before.webp" alt="Визуализация той же комнаты без отделки" width="1899" height="828"></div>
+    </div>
+    <div class="points">
+      <button class="spot panels" aria-label="Отделка стен" aria-expanded="false"><span>Стеновые панели под дуб</span></button>
+      <button class="spot lamp" aria-label="Освещение" aria-expanded="false"><span>Монтаж подвесного светильника</span></button>
+      <button class="spot floor" aria-label="Напольное покрытие" aria-expanded="false"><span>Укладка паркета ёлочкой</span></button>
+    </div>
+    <div class="compare" role="group" aria-label="Сравнить этапы ремонта">
+      <button aria-pressed="false">До ремонта</button><button aria-pressed="true">После</button>
+    </div>
+  </div>
+</section>
+<section id="works" tabindex="-1" aria-labelledby="work-title">
+  <div class="work-head"><h2 id="work-title">Наши работы</h2><div class="arrows"><button class="round prev" aria-label="Предыдущие проекты"><svg aria-hidden="true"><use href="#arrow"/></svg></button><button class="round next" aria-label="Следующие проекты"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
+  <div class="rail">
+    <button class="project" data-pics="assets/0-0.webp assets/0-1.webp assets/0-2.webp assets/0-3.webp assets/0-4.webp" data-cost="2 150 000 ₽" data-time="5 месяцев" data-type="Двухкомнатная квартира">
+      <span class="frame"><img src="assets/0-0.webp" width="600" height="660" loading="lazy" alt="Коридор со скрытой подсветкой"><span class="round"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></span>
+      <span class="caption"><strong>ЖК «Клубный Дом»</strong><span class="details"><span>70 м²</span><span>5 месяцев</span></span></span>
+    </button>
+    <button class="project" data-pics="assets/5-0.webp assets/5-1.webp assets/5-2.webp assets/5-3.webp assets/5-4.webp" data-cost="950 000 ₽" data-time="2,5 месяца" data-type="Двухкомнатная квартира">
+      <span class="frame"><img src="assets/5-0.webp" width="600" height="660" loading="lazy" alt="Голубая кухня с подсветкой рабочей зоны"><span class="round"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></span>
+      <span class="caption"><strong>ЖК «Горки»</strong><span class="details"><span>65 м²</span><span>2,5 месяца</span></span></span>
+    </button>
+    <button class="project" data-pics="assets/2-4.webp assets/2-5.webp assets/2-2.webp assets/2-3.webp assets/2-0.webp assets/2-1.webp" data-cost="2 600 000 ₽" data-time="6 месяцев" data-type="Двухкомнатная квартира">
+      <span class="frame"><img src="assets/2-4.webp" width="600" height="660" loading="lazy" alt="Ванная с акцентной зелёной плиткой"><span class="round"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></span>
+      <span class="caption"><strong>ЖК «Клубный Дом»</strong><span class="details"><span>85 м²</span><span>6 месяцев</span></span></span>
+    </button>
+    <button class="project" data-pics="assets/3-0.webp assets/3-1.webp assets/3-2.webp assets/3-3.webp assets/3-4.webp" data-cost="920 000 ₽" data-time="2,5 месяца" data-type="Однокомнатная квартира">
+      <span class="frame"><img src="assets/3-0.webp" width="600" height="660" loading="lazy" alt="Рельефное панно на стене"><span class="round"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></span>
+      <span class="caption"><strong>Улица Чекистов</strong><span class="details"><span>45 м²</span><span>2,5 месяца</span></span></span>
+    </button>
+    <button class="project" data-pics="assets/4-3.webp assets/4-0.webp assets/4-1.webp assets/4-2.webp assets/4-4.webp" data-cost="2 750 000 ₽" data-time="6 месяцев" data-type="Трёхкомнатная квартира">
+      <span class="frame"><img src="assets/4-3.webp" width="600" height="660" loading="lazy" alt="Душевая со стеклянной перегородкой"><span class="round"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></span>
+      <span class="caption"><strong>ЖК «Екатерининский Парк»</strong><span class="details"><span>90 м²</span><span>6 месяцев</span></span></span>
+    </button>
+    <button class="project" data-pics="assets/1-2.webp assets/1-3.webp assets/1-0.webp assets/1-1.webp" data-cost="550 000 ₽" data-time="2 месяца" data-type="Однокомнатная квартира">
+      <span class="frame"><img src="assets/1-2.webp" width="600" height="660" loading="lazy" alt="Ванная в светлом и тёмном керамограните"><span class="round"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></span>
+      <span class="caption"><strong>ЖК «Исетский Парк»</strong><span class="details"><span>40 м²</span><span>2 месяца</span></span></span>
+    </button>
+  </div>
+</section>
+</main>
+</div>
+<dialog aria-labelledby="panel-title">
+  <div class="panel">
+    <button class="round close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="panel-title"></h2>
+    <div id="navigation" hidden></div>
+    <div id="contacts" hidden>
+      <div class="line">+7 (950) 656-23-08</div>
+      <div class="line">+7 (343) 201-00-19</div>
+      <div class="line">trucob-65@list.ru</div>
+      <div class="line address">Екатеринбург, ул. Фронтовых Бригад, 31, офис 100</div>
+    </div>
+    <div id="about" hidden>
+      <p>СК «Колорит» ремонтирует квартиры, дома и офисы в Екатеринбурге. Работаем по вашему проекту или разрабатываем свой.</p>
+      <p>Замерщик бесплатно осмотрит помещение и составит смету. Сроки согласуем в договоре. На отделочные работы даём гарантию 3 года.</p>
+      <button class="primary" data-open="contacts">Контакты <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div id="services" hidden>
+      <p>Выберите вид ремонта, чтобы рассчитать стоимость работ для вашей площади.</p>
+      <div class="rates"></div>
+    </div>
+    <div id="calc" hidden>
+      <label for="job">Вид ремонта</label>
+      <select id="job">
+        <option value="10000">Косметический</option>
+        <option value="15000" selected>Капитальный в новостройке</option>
+        <option value="18000">Дизайнерский</option>
+      </select>
+      <label for="area">Площадь, м²</label>
+      <input id="area" inputmode="decimal" autocomplete="off" value="60" maxlength="8" aria-describedby="estimate">
+      <div id="estimate" aria-live="polite">
+        <span class="rate"></span><output for="job area"></output>
+      </div>
+      <p>Это ориентир по стоимости работ. Точную смету составим после бесплатного замера.</p>
+    </div>
+    <div id="gallery" hidden>
+      <div class="photo"><img src="assets/0-0.webp" loading="lazy" alt="" width="900" height="980"></div>
+      <div class="gallery-controls"><span class="num" aria-live="polite"></span><div class="arrows"><button class="round prev" aria-label="Предыдущее фото"><svg aria-hidden="true"><use href="#arrow"/></svg></button><button class="round next" aria-label="Следующее фото"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
+      <div class="facts"><p></p><dl></dl><button class="primary" data-open="calc">Рассчитать свой ремонт <svg aria-hidden="true"><use href="#diagonal"/></svg></button></div>
+    </div>
+  </div>
+</dialog>
+<noscript><style>.room :is(.points,.compare),nav button,.skip,.copy .primary,.menu,.arrows,.place svg {display:none}.place{pointer-events:none}</style></noscript>
+</body>
+</html>
+
+
+
