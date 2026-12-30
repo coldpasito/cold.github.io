@@ -1,0 +1,29 @@
+:root {
+  --color-paper: oklch(99.1% .003 90);
+  --color-ink: oklch(20% .009 80);
+  --color-accent: oklch(91.5% .185 100);
+  --color-accent-ink: var(--color-ink);
+  --color-muted: oklch(42% .01 80);
+  --color-rule: oklch(83% .005 80);
+  --color-focus: currentColor;
+  --white: oklch(99.7% .005 90);
+  --line: oklch(100% 0 0 / .32);
+  --glass: oklch(100% 0 0 / .19);
+  --veil: oklch(10% .008 80 / .61);
+  --deep: oklch(10% .008 80 / .48);
+  --shade: oklch(10% .008 80 / .32);
+  --back: oklch(23% .03 65);
+  --tile: oklch(91.28% .005 35);
+  --mask: oklch(0% 0 0);
+  --font-display: Onest, system-ui, sans-serif;
+  --font-body: var(--font-display);
+  --text-md: 1rem;
+  --text-display: clamp(5rem,6.85vw,7.55rem);
+  --ease-out: cubic-bezier(.22,1,.36,1);
+  --slide: cubic-bezier(.65,0,.35,1);
+  --space-3xl: 0px;
+  --container: 1720px;
+  --gutter: clamp(40px,5.25vw,96px);
+  --gap-columns: 20px;
+}
+
