@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <meta name="robots" content="noindex">
+  <title>Армстрой — натяжные потолки и освещение в Курске</title>
+  <meta name="description" content="Выберите потолок и освещение для своего интерьера. Посмотрите примеры и запишитесь на замер в Курске.">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="living.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gsap.min.js"></script>
+  <script defer src="ScrollTrigger.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="call" viewBox="0 0 24 24"><path d="M3.3 3.4c1-1 3.9-1.6 4.5-.3l2 4.4c.5 1.2-.9 2.2-2 3.3a14.8 14.8 0 0 0 5.4 5.4c1.1-1.1 2.1-2.5 3.3-2l4.4 2c1.3.6.7 3.5-.3 4.5C16.2 25.1-1.1 7.8 3.3 3.4Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20M4 20l2.4-2.4M17.6 6.4 20 4"/></symbol>
+  </svg>
+  <button class="skip" data-scroll="works">К примерам</button>
+  <main>
+    <section class="hero" aria-labelledby="title" id="home" tabindex="-1">
+      <div class="room" aria-hidden="true">
+        <img src="living.webp" alt="" fetchpriority="high" width="1672" height="941">
+        <img class="dusk" src="dusk.webp" alt="" width="1672" height="941">
+      </div>
+      <div class="wrap opening">
+        <header>
+          <div class="brand"><img src="mark.svg" alt="" width="52" height="38">Армстрой</div>
+          <nav id="nav" aria-label="Основное меню">
+            <button data-panel="ceilings">Потолки<svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></button>
+            <button data-panel="lighting">Освещение</button>
+            <button data-scroll="works">Наши работы</button>
+            <button data-panel="contact">Контакты</button>
+          </nav>
+          <div class="phone"><svg><use href="#call"/></svg><span>+7 (4712) 200-002</span></div>
+          <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+        </header>
+        <div class="copy">
+          <h1 id="title"><span><span>Натяжные</span></span> <span><span>потолки в Курске</span></span></h1>
+          <p>Подберём полотно, спланируем освещение<br> и установим всё под ключ.</p>
+          <button class="primary" data-panel="measure">Записаться на замер<svg><use href="#arrow"/></svg></button>
+        </div>
+        <div class="foot">
+          <button class="jump" data-scroll="works" aria-label="Смотреть работы"><span class="circle"><svg><use href="#arrow"/></svg></span><span><span>Смотреть </span>работы</span></button>
+          <button class="switch" role="switch" aria-label="Потолочное освещение" aria-checked="true"><span>Выключить свет</span><i><b><svg><use href="#sun"/></svg></b></i></button>
+        </div>
+      </div>
+      <div class="points">
+        <button class="point line" data-panel="line" aria-label="Световые линии"><svg><use href="#plus"/></svg></button>
+        <button class="point track" data-panel="track" aria-label="Трековые светильники"><svg><use href="#plus"/></svg></button>
+      </div>
+    </section>
+    <section class="works wrap" id="works" tabindex="-1" aria-labelledby="gallery-title">
+      <div class="gallery-head">
+        <h2 id="gallery-title">Наши работы</h2>
+        <div class="controls">
+          <button class="prev circle" aria-label="Назад"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="next circle" aria-label="Вперёд"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="collection" aria-live="polite">
+        <button class="work" aria-label="Увеличить. Двойной световой контур">
+          <span class="frame"><img src="work/14.jpg" width="750" height="563" alt="Два прямоугольника света вокруг подвесной люстры"></span>
+          <span>Двойной световой контур<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="work" aria-label="Увеличить. Световые линии в коридоре">
+          <span class="frame"><img src="work/16.jpg" width="562" height="750" alt="Поперечные полосы света между стенами коридора"></span>
+          <span>Световые линии в коридоре<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="work" aria-label="Увеличить. Подсветка в нише">
+          <span class="frame"><img src="work/1.jpg" width="750" height="563" alt="Светлая ниша и два встроенных светильника в двухуровневом потолке"></span>
+          <span>Подсветка в нише<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="work" aria-label="Увеличить. Свет в душевой">
+          <span class="frame"><img src="work/17.jpg" width="562" height="750" alt="Круглый светильник с пятью лампами над душевой"></span>
+          <span>Свет в душевой<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="work" aria-label="Увеличить. Освещение на кухне">
+          <span class="frame"><img src="work/12.jpg" width="750" height="563" alt="Глянцевое полотно и люстра на кухне"></span>
+          <span>Освещение на кухне<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="work" aria-label="Увеличить. Поворотные светильники">
+          <span class="frame"><img src="work/18.jpg" width="562" height="750" alt="Светильники на изогнутой штанге в ванной комнате"></span>
+          <span>Поворотные светильники<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+      </div>
+      <div class="end">
+        <button data-scroll="home">Наверх<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+    <dialog class="viewer" aria-labelledby="caption">
+      <button class="close circle" aria-label="Закрыть"><svg><use href="#plus"/></svg></button>
+      <img alt="">
+      <div class="viewer-bar"><p id="caption" aria-live="polite"></p><div class="controls">
+          <button class="prev circle" aria-label="Назад"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="next circle" aria-label="Вперёд"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div></div>
+    </dialog>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title">
+    <button class="close circle" aria-label="Закрыть"><svg><use href="#plus"/></svg></button>
+    <h2 id="panel-title"></h2>
+    <div class="details"></div>
+  </dialog>
+  <template id="measure">
+    <p>Позвоните или напишите нам, чтобы выбрать удобное время для замера в Курске.</p>
+    <p class="contact-info">+7 (4712) 200-002<br>ac@armstroygroup.ru</p>
+  </template>
+  <template id="contact">
+    <p>Армстрой, Курск</p>
+    <p class="contact-info">+7 (4712) 200-002<br>ac@armstroygroup.ru</p>
+  </template>
+  <template id="ceilings">
+    <p>Для натяжного потолка подберём фактуру полотна и расположение света. Для подвесного подберём плиты и светильники по размеру ячеек.</p>
+  </template>
+  <template id="lighting">
+    <button data-panel="line">Световые линии</button>
+    <button data-panel="track">Трековые светильники</button>
+  </template>
+  <template id="line">
+    <p>Светодиодная лента спрятана за рассеивателем вровень с полотном. В этой гостиной линия повторяет угол комнаты и освещает зону у окна.</p>
+    <button data-panel="measure">Записаться на замер</button>
+  </template>
+  <template id="track">
+    <p>Светильники можно двигать вдоль трека и поворачивать. Здесь они направлены на стену, чтобы подчеркнуть рисунок дерева.</p>
+    <button data-panel="measure">Записаться на замер</button>
+  </template>
+</body>
+</html>
